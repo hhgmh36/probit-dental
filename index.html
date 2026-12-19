@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Probit Dental - informacion për klinikën, stafin dhe shërbimet stomatologjike.">
+  <title>Probit Dental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-container">
+      <a class="brand" href="#" aria-label="Probit Dental - faqja kryesore">
+        <img class="brand-logo" src="assets/logo.png" alt="Probit Dental">
+      </a>
+
+      <nav class="main-navigation" aria-label="Navigimi kryesor">
+        <ul class="navigation-list">
+          <li><a href="#clinic">Klinika</a></li>
+          <li><a href="#dentist">Stafi</a></li>
+          <li><a href="#services">Shërbimet</a></li>
+          <li><a href="#environment">Ambientet</a></li>
+        </ul>
+      </nav>
+
+      <a class="header-action" href="#contact">Kontakti</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline
+             aria-label="Video prezantuese e klinikës Probit Dental">
+        <source src="assets/video-main.mp4" type="video/mp4">
+        Probit Dental - Kujdes stomatologjik i personalizuar.
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Mirë se vini në Probit Dental</p>
+        <h1 id="hero-title">Buzëqeshja juaj, kujdesi ynë.</h1>
+        <p class="hero-description">
+          Me një qasje moderne dhe të personalizuar, ofrojmë kujdes stomatologjik për shëndetin, rehati dhe besimin tuaj.
+        </p>
+        <div class="hero-actions">
+          <a class="hero-button hero-button-primary" href="#services">Shiko shërbimet</a>
+          <a class="hero-button hero-button-secondary" href="#contact">Kontakto klinikën</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-strip" id="contact" aria-label="Informacionet e kontaktit">
+      <div class="contact-strip-container">
+        <div class="contact-strip-item">
+          <span class="contact-strip-label">Telefon</span>
+          <a href="tel:+000000000">+00 000 000</a>
+        </div>
+        <div class="contact-strip-item">
+          <span class="contact-strip-label">Email</span>
+          <a href="mailto:info@probitdental.com">info@probitdental.com</a>
+        </div>
+        <div class="contact-strip-item">
+          <span class="contact-strip-label">Lokacioni</span>
+          <a href="#contact">Adresa e klinikës</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="section-container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Shërbimet tona</p>
+          <h2 id="services-title">Kujdes stomatologjik për çdo nevojë</h2>
+          <p class="section-description">
+            Zgjidhni shërbimin që ju nevojitet dhe njihuni me qasjen tonë ndaj kujdesit dentar.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>01</span>
+            </div>
+            <h3>Stomatologji e përgjithshme</h3>
+            <p>Kontrolle rutinë, diagnozë dhe kujdes i përgjithshëm për shëndetin e gojës.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>02</span>
+            </div>
+            <h3>Higjenë dhe pastrim</h3>
+            <p>Pastrim profesional dhe kujdes për ruajtjen e dhëmbëve dhe mishrave të zgavrës orale.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>03</span>
+            </div>
+            <h3>Endodonti</h3>
+            <p>Vlerësim dhe trajtim i problemeve që lidhen me pjesën e brendshme të dhëmbit.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>04</span>
+            </div>
+            <h3>Implantologji</h3>
+            <p>Zgjidhje të planifikuara për restaurimin e dhëmbëve të humbur.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>05</span>
+            </div>
+            <h3>Ortodonti</h3>
+            <p>Trajtime për nivelimin e dhëmbëve dhe pozicionimin e nofullës.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-mark" aria-hidden="true">
+              <span>06</span>
+            </div>
+            <h3>Stomatologji estetike</h3>
+            <p>Opsione për përmirësimin estetik të buzëqeshjes, sipas nevojave individuale.</p>
+            <a href="#">Lexo më shumë</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dentist" id="dentist" aria-labelledby="dentist-title">
+      <div class="section-container">
+        <article class="dentist-card">
+          <div class="dentist-media">
+            <img src="assets/doctor.png" alt="Dr. Ensar Qazimi në klinikë" loading="lazy">
+          </div>
+
+          <div class="dentist-content">
+            <p class="section-eyebrow">Stafi i klinikës</p>
+            <h2 id="dentist-title">Dr. Ensar Qazimi</h2>
+            <p class="dentist-role">Stomatolog me qasje të personalizuar</p>
+            <p>
+              Me një filozofi të bazuar në dëgjimin e kujdesshëm të pacientit dhe trajtimin me detaje,
+              Dr. Ensar Qazimi ndjek një standard të qartë dhe të rehatshëm gjatë çdo vlerësimi.
+              Qasja e tij kombinon profesionalizmin klinik me komunikimin e thjeshtë, me qëllim që
+              pacientët të kuptojnë mundësitë e trajtimit dhe të ndihen të sigurt në çdo hap.
+            </p>
+            <a class="dentist-link" href="#contact">Kontakto klinikën</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="location" id="location" aria-labelledby="location-title">
+      <div class="section-container location-container">
+        <div class="location-content">
+          <p class="section-eyebrow">Lokacioni</p>
+          <h2 id="location-title">Na gjeni lehtësisht</h2>
+          <p class="location-description">
+            Klinika është e pozicionuar në një zonë të aksesueshme për vizitorë.
+            Adresa dhe udhëzimet përfundimtare do të shtohen pas konfirmimit të lokacionit real.
+          </p>
+
+          <address class="location-details">
+            <div>
+              <span>Adresa</span>
+              <p>Adresa e klinikës - placeholder</p>
+            </div>
+            <div>
+              <span>Orari i kontaktit</span>
+              <p>Orari i punës - placeholder</p>
+            </div>
+          </address>
+
+          <a class="location-link" href="https://maps.google.com/" target="_blank" rel="noopener noreferrer">
+            Hap në Google Maps
+          </a>
+        </div>
+
+        <div class="location-map">
+          <iframe
+            title="Harta e lokacionit të Probit Dental"
+            src="https://maps.google.com/maps?q=Dental%20Clinic&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Probit Dental">
+        <p>Kujdes stomatologjik i personalizuar, me profesionalizëm dhe besueshmëri.</p>
+      </div>
+
+      <nav class="footer-navigation" aria-label="Navigimi në footer">
+        <h2>Faqe</h2>
+        <a href="#location">Klinika</a>
+        <a href="#dentist">Stafi</a>
+        <a href="#services">Shërbimet</a>
+        <a href="#location">Lokacioni</a>
+      </nav>
+
+      <address class="footer-contact">
+        <h2>Kontakti</h2>
+        <a href="tel:+000000000">+00 000 000</a>
+        <a href="mailto:info@probitdental.com">info@probitdental.com</a>
+        <p>Adresa e klinikës - placeholder</p>
+      </address>
+
+      <div class="footer-hours">
+        <h2>Orari i punës</h2>
+        <p>Hënë - Premte: të shtohet orari</p>
+        <p>Shtunë - Diell: të shtohet orari</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Probit Dental. Të gjitha të drejtat e rezervuara.</p>
+      <div>
+        <a href="#">Privatësia</a>
+        <a href="#">Kushtet</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
